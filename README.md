@@ -12,13 +12,21 @@ A free, MIT-licensed agent skill that teaches coding agents to build iOS apps th
 
 Private, local hold-to-talk dictation for Apple Silicon Macs. Hold a global hotkey, speak, and release to insert the transcript into the focused field, using macOS Accessibility APIs and on-device Whisper through MLX. Free, MIT-licensed open-source software, run from source. Site: [sdefendre.github.io/freevoicetranscribe](https://sdefendre.github.io/freevoicetranscribe/).
 
+### [Houseview](https://github.com/Sdefendre/listing-in-3d)
+
+Interactive 3D house tours modeled from listing photos for three Central Florida homes, built with three.js and Vite. Site: [listing-in-3d.vercel.app](https://listing-in-3d.vercel.app/).
+
 ### [LingBot Spatial](https://github.com/Sdefendre/lingbot-vision-pro)
 
 A visionOS demo that brings LingBot-Map streaming 3D reconstruction into Apple Vision Pro with SwiftUI and RealityKit. It includes a glass control window, a table-scale volumetric preview, and a mixed immersive walkthrough of poses, keyframe frustums, and colored geometry.
 
 ### [Spindle City](https://github.com/Sdefendre/spindle-city)
 
-A street-level exploration and driving game of Fall River, and a second bounded New Bedford map, built from OpenStreetMap extracts. A native Godot 4 port lives alongside the earlier browser version.
+An open-source Three.js browser game about walking and driving through Fall River and New Bedford, built from real OpenStreetMap extracts with no build step. Site: [sdefendre.github.io/spindle-city](https://sdefendre.github.io/spindle-city/).
+
+### [Tandem](https://github.com/Sdefendre/tandem)
+
+An open-source macOS app for driving your Mac by voice or text with a visible action trail, confirmation before sensitive actions, and a Stop button. Built with SwiftUI and macOS Accessibility.
 
 ### [UMB Campus 3D](https://github.com/Sdefendre/umb-campus-3d)
 
@@ -30,6 +38,9 @@ A Next.js money dashboard. Import a CSV or PDF bank statement, chart the rows, o
 
 ## Also public
 
+- [Jacobian-Guided Adaptive Recurrence (JGAR)](https://github.com/Sdefendre/jacobian-guided-adaptive-recurrence) — open research proposal, slide deck, and PyTorch JVP reference implementation for neural networks that allocate reasoning depth via local sensitivity diagnostics. Site: [sdefendre.github.io/jacobian-guided-adaptive-recurrence](https://sdefendre.github.io/jacobian-guided-adaptive-recurrence/).
+- [MLX Recurrent Diffusion](https://github.com/Sdefendre/steve-mlx-recurrent-diffusion) — open-source <1M-parameter MLX recurrent masked-diffusion prototype, benchmarks, and PyTorch Colab port.
+- [Voice Butler Skill](https://github.com/Sdefendre/voice-butler-skill) — local British butler voice notifications for Claude Code and OpenAI Codex using Kokoro TTS.
 - [Traces](https://github.com/Sdefendre/traces-app) — a local-first knowledge workspace: Markdown notes on disk, a 3D wiki-link graph, and a multi-provider AI assistant, built with Electron, Next.js, and React Three Fiber. Site: [sdefendre.github.io/traces-app](https://sdefendre.github.io/traces-app/).
 - [Portfolio](https://github.com/Sdefendre/steve-defendre-portfolio) — personal site for selected work and contact, at [steve-defendre-portfolio.vercel.app](https://steve-defendre-portfolio.vercel.app).
 
